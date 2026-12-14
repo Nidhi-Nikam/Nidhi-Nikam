@@ -1,12 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
-<style>text{font:18px monospace;opacity:0;animation:s 14s infinite}@keyframes s{0%{opacity:0}2%,94%{opacity:1}100%{opacity:0}}</style>
-<rect width="800" height="400" rx="14" fill="#0f172a"/><circle cx="28" cy="26" r="8" fill="#ef4444"/><circle cx="54" cy="26" r="8" fill="#facc15"/><circle cx="80" cy="26" r="8" fill="#22c55e"/>
-<text x="30" y="80" fill="#22c55e" style="animation-delay:0.0s">$ whoami</text>
-<text x="30" y="120" fill="#f8fafc" style="animation-delay:0.9s">Nidhi Nikam, Java Full Stack Developer in the making</text>
-<text x="30" y="160" fill="#22c55e" style="animation-delay:1.8s">$ cat skills.txt</text>
-<text x="30" y="200" fill="#facc15" style="animation-delay:2.7s">Java | Spring Boot | React | MySQL</text>
-<text x="30" y="240" fill="#22c55e" style="animation-delay:3.6s">$ ls hobbies/</text>
-<text x="30" y="280" fill="#f472b6" style="animation-delay:4.5s">dancing/   reading/   photography/</text>
-<text x="30" y="320" fill="#22c55e" style="animation-delay:5.4s">$ ./hire-me.sh</text>
-<text x="30" y="360" fill="#38bdf8" style="animation-delay:6.3s">Open to internships. Say hi!</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="612" viewBox="0 0 800 612">
+<style>text{font:17px monospace;white-space:pre;opacity:0;animation:s .1s forwards}@keyframes s{to{opacity:1}}</style>
+<rect width="800" height="612" rx="14" fill="#0f172a"/><circle cx="28" cy="26" r="8" fill="#ef4444"/><circle cx="54" cy="26" r="8" fill="#facc15"/><circle cx="80" cy="26" r="8" fill="#22c55e"/>
+<text x="30" y="74" xml:space="preserve" style="animation-delay:0.7s"><tspan fill="#22c55e">$ whoami</tspan></text>
+<text x="30" y="102" xml:space="preserve" style="animation-delay:1.0s"><tspan fill="#e2e8f0">Nidhi Nikam, Java Full Stack Developer in the making</tspan></text>
+<text x="30" y="158" xml:space="preserve" style="animation-delay:1.7s"><tspan fill="#22c55e">$ cat projects/skillswap.md</tspan></text>
+<text x="30" y="186" xml:space="preserve" style="animation-delay:2.0s"><tspan fill="#e2e8f0">SkillSwap Campus Connect</tspan><tspan fill="#64748b">  # solo build</tspan></text>
+<text x="30" y="214" xml:space="preserve" style="animation-delay:2.3s"><tspan fill="#38bdf8">auth  </tspan><tspan fill="#e2e8f0">Spring Security + JWT</tspan></text>
+<text x="30" y="242" xml:space="preserve" style="animation-delay:2.6s"><tspan fill="#38bdf8">api   </tspan><tspan fill="#e2e8f0">Spring Boot REST, MySQL</tspan></text>
+<text x="30" y="298" xml:space="preserve" style="animation-delay:3.3s"><tspan fill="#22c55e">$ tree stack/</tspan></text>
+<text x="30" y="326" xml:space="preserve" style="animation-delay:3.6s"><tspan fill="#facc15">backend/   </tspan><tspan fill="#e2e8f0">Java  Spring Boot  Spring Security  JDBC</tspan></text>
+<text x="30" y="354" xml:space="preserve" style="animation-delay:3.9s"><tspan fill="#facc15">frontend/  </tspan><tspan fill="#e2e8f0">HTML  CSS  JavaScript  React</tspan></text>
+<text x="30" y="382" xml:space="preserve" style="animation-delay:4.2s"><tspan fill="#facc15">database/  </tspan><tspan fill="#e2e8f0">MySQL  SQL Server</tspan></text>
+<text x="30" y="410" xml:space="preserve" style="animation-delay:4.5s"><tspan fill="#facc15">tools/     </tspan><tspan fill="#e2e8f0">Git  GitHub  Maven  VS Code</tspan></text>
+<text x="30" y="466" xml:space="preserve" style="animation-delay:5.2s"><tspan fill="#22c55e">$ ls hobbies/</tspan></text>
+<text x="30" y="494" xml:space="preserve" style="animation-delay:5.5s"><tspan fill="#f472b6">dancing/   reading/   photography/</tspan></text>
+<text x="30" y="550" xml:space="preserve" style="animation-delay:6.2s"><tspan fill="#22c55e">$ ./hire-me.sh</tspan></text>
+<text x="30" y="578" xml:space="preserve" style="animation-delay:6.5s"><tspan fill="#38bdf8">Open to internships. Say hi below.</tspan></text>
 </svg>
