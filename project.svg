@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ec4899"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
-<style>text{font-family:Segoe UI,Arial,sans-serif;font-weight:700}.m{stroke-dasharray:90 1900;animation:r 4s linear infinite}@keyframes r{to{stroke-dashoffset:-1990}}.d{animation:p 1.2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}</style>
-<rect x="3" y="3" width="794" height="224" rx="18" fill="#111827" stroke="url(#g)" stroke-width="4"/><rect class="m" x="3" y="3" width="794" height="224" rx="18" fill="none" stroke="#fff" stroke-width="4"/><text x="32" y="52" font-size="30" fill="url(#g)" text-anchor="start">SkillSwap Campus Connect</text>
-<text x="32" y="86" font-size="17" fill="#e5e7eb" text-anchor="start">Got a skill? Want one? Students find each other and swap. Built solo.</text>
-<circle class="d" cx="40" cy="119" r="7" fill="#f472b6" style="animation-delay:-0.0s"/><text x="58" y="125" font-size="17" fill="#f472b6" text-anchor="start">Login secured with Spring Security + JWT</text>
-<circle class="d" cx="40" cy="149" r="7" fill="#facc15" style="animation-delay:-0.4s"/><text x="58" y="155" font-size="17" fill="#facc15" text-anchor="start">Profiles, student discovery, swap requests</text>
-<circle class="d" cx="40" cy="179" r="7" fill="#22d3ee" style="animation-delay:-0.8s"/><text x="58" y="185" font-size="17" fill="#22d3ee" text-anchor="start">Spring Boot REST APIs + MySQL</text>
-<text x="768" y="208" font-size="15" fill="#a78bfa" text-anchor="end">open repo →</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="272" viewBox="0 0 800 272">
+<style>text{font:16px monospace;white-space:pre}</style>
+<rect width="800" height="272" rx="14" fill="#0f172a"/><circle cx="28" cy="26" r="8" fill="#ef4444"/><circle cx="54" cy="26" r="8" fill="#facc15"/><circle cx="80" cy="26" r="8" fill="#22c55e"/>
+<text x="30" y="76" xml:space="preserve"><tspan fill="#22c55e">$ cat projects/skillswap.md</tspan></text>
+<text x="30" y="108" xml:space="preserve"><tspan fill="#e2e8f0">SkillSwap Campus Connect</tspan><tspan fill="#64748b">  # solo build</tspan></text>
+<text x="30" y="140" xml:space="preserve"><tspan fill="#64748b">Students find each other and exchange skills.</tspan></text>
+<text x="30" y="172" xml:space="preserve"><tspan fill="#38bdf8">auth  </tspan><tspan fill="#e2e8f0">Spring Security + JWT</tspan></text>
+<text x="30" y="204" xml:space="preserve"><tspan fill="#38bdf8">api   </tspan><tspan fill="#e2e8f0">Spring Boot REST, layered architecture</tspan></text>
+<text x="30" y="236" xml:space="preserve"><tspan fill="#38bdf8">db    </tspan><tspan fill="#e2e8f0">MySQL</tspan></text>
 </svg>

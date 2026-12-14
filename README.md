@@ -2,12 +2,11 @@
 <img src="terminal.svg" width="100%" />
 </div>
 
-## ~/projects
 <a href="https://github.com/Nidhi194/SkillSwap-CampusConnect"><img src="project.svg" width="100%" /></a>
 
-## ~/stack
 <img src="stack.svg" width="100%" />
 
-## ~/contact
-<a href="https://linkedin.com/in/nidhinikam-a57565308"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge" /></a>
-<a href="mailto:nidhinikam1904@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-ec4899?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<div align="center">
+<a href="https://linkedin.com/in/nidhinikam-a57565308"><img src="https://img.shields.io/badge/%24_open-linkedin-0f172a?style=flat-square" height="28" /></a>
+<a href="mailto:nidhinikam1904@gmail.com"><img src="https://img.shields.io/badge/%24_send-email-0f172a?style=flat-square" height="28" /></a>
+</div>
