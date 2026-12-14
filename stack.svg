@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
-<style>text{font:16px monospace;white-space:pre}</style>
-<rect width="800" height="240" rx="14" fill="#0f172a"/><circle cx="28" cy="26" r="8" fill="#ef4444"/><circle cx="54" cy="26" r="8" fill="#facc15"/><circle cx="80" cy="26" r="8" fill="#22c55e"/>
-<text x="30" y="76" xml:space="preserve"><tspan fill="#22c55e">$ tree stack/</tspan></text>
-<text x="30" y="108" xml:space="preserve"><tspan fill="#facc15">backend/   </tspan><tspan fill="#e2e8f0">Java  Spring Boot  Spring Security  JDBC</tspan></text>
-<text x="30" y="140" xml:space="preserve"><tspan fill="#facc15">frontend/  </tspan><tspan fill="#e2e8f0">HTML  CSS  JavaScript  React</tspan></text>
-<text x="30" y="172" xml:space="preserve"><tspan fill="#facc15">database/  </tspan><tspan fill="#e2e8f0">MySQL  SQL Server</tspan></text>
-<text x="30" y="204" xml:space="preserve"><tspan fill="#facc15">tools/     </tspan><tspan fill="#e2e8f0">Git  GitHub  Maven  VS Code</tspan></text>
-</svg>
